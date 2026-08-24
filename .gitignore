@@ -1,0 +1,46 @@
+# Gradle
+.gradle/
+**/build/
+build-logic/**/build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/**/build/
+
+# Local configuration
+local.properties
+
+# Kotlin
+.kotlin/
+
+# Log files
+*.log
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+
+# Android build artifacts
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Keystores and signing (never commit real signing material)
+*.jks
+*.keystore
+key.properties
+
+# Firebase / Google Services (contains project-specific keys)
+google-services.json
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
